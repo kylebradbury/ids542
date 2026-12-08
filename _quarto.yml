@@ -27,9 +27,9 @@ website:
   draft-mode: gone
   navbar:
     title: "IDS 542 · Applied Machine Learning · 2027"
-    # left:
-      # - href: ./schedule.qmd
-      #   text: Schedule
+    left:
+      - href: ./schedule.qmd
+        text: Schedule
       # - href: https://canvas.duke.edu/courses/72635
       #   text: Canvas
       # - href: https://edstem.org/us/courses/90514
@@ -47,7 +47,7 @@ website:
       - index.qmd
       - section: "Course Info"
         contents:
-          # - schedule.qmd
+          - schedule.qmd
           # - syllabus.qmd
           - contacts.qmd
           - pedagogy.qmd
